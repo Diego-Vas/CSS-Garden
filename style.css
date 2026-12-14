@@ -1,0 +1,174 @@
+body#css-zen-garden {
+	margin: 0;
+	color: #e6e8f0;
+    font-family: system-ui, -apple-system, sans-serif;
+	background-color: #090a0f;
+	background-image: 
+	radial-gradient(2px 2px at 20px 30px, #ffffff, transparent),
+    radial-gradient(2px 2px at 40px 70px, rgba(255, 255, 255, 0.8), transparent),
+    radial-gradient(1px 1px at 90px 40px, #ffffff, transparent),
+    radial-gradient(2px 2px at 160px 120px, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(1px 1px at 230px 180px, #ffffff, transparent),
+    radial-gradient(1.5px 1.5px at 310px 80px, #a5c8ff, transparent),
+    radial-gradient(2px 2px at 380px 240px, #ffffff, transparent),
+    radial-gradient(1px 1px at 450px 150px, rgba(255, 255, 255, 0.7), transparent),
+    linear-gradient(to bottom, #090a0f 0%, #1b2735 100%);
+	
+	background-size: 
+    550px 550px, 
+    350px 350px, 
+    250px 250px, 
+    450px 450px, 
+    300px 300px, 
+    600px 600px, 
+    500px 500px, 
+    400px 400px,
+    100% 100%;
+    
+    background-attachment: fixed;
+}
+
+a {
+    color: #7dd3fc; 
+    text-decoration: none;
+    border-bottom: 1px dotted rgba(125, 211, 252, 0.4);
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+a:visited {
+    color: #c4b5fd;
+}
+
+a:hover, a:focus {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+    text-shadow: 0 0 8px rgba(125, 211, 252, 0.8);
+}
+
+.page-wrapper {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2.5rem;
+    background: rgba(11, 15, 29, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(6px);
+}
+
+.intro {
+    grid-column: 1 / -1;
+}
+
+header[role="banner"] {
+    text-align: center;
+    padding: 2rem 1rem 3rem;
+    border-bottom: 1px solid rgba(125, 211, 252, 0.2);
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 3.2rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0;
+    color: #ffffff;
+    text-shadow: 
+	0 0 12px rgba(255, 255, 255, 0.6),
+    0 0 28px rgba(56, 189, 248, 0.5);
+}
+
+header h2 {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #93c5fd;
+    margin-top: 0.75rem;
+}
+
+h3 {
+    color: #fde68a; 
+    font-size: 1.35rem;
+    letter-spacing: 0.04em;
+    margin-top: 2rem;
+    border-bottom: 1px solid rgba(253, 230, 138, 0.2);
+    padding-bottom: 0.4rem;
+}
+
+p {
+    line-height: 1.75;
+    color: #cbd5e1;
+}
+
+abbr {
+    text-decoration: none;
+    border-bottom: 1px dashed #64748b;
+    cursor: help;
+}
+
+.sidebar {
+    background: rgba(15, 23, 42, 0.65);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(125, 211, 252, 0.15);
+    align-self: start;
+}
+
+.sidebar h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.sidebar li {
+    padding: 0.65rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 0.92rem;
+    color: #94a3b8;
+}
+
+.sidebar li:last-child {
+    border-bottom: none;
+}
+
+.design-name {
+    display: block;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.15rem;
+}
+
+footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(125, 211, 252, 0.2);
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+footer a {
+    padding: 0.4rem 0.9rem;
+    border: 1px solid rgba(125, 211, 252, 0.35);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    background: rgba(30, 41, 59, 0.5);
+}
+
+footer a:hover {
+    background: rgba(125, 211, 252, 0.2);
+}
+
+
